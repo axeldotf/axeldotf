@@ -1,7 +1,9 @@
 # 👋 Hey there, I'm Alessandro (@axeldotf)
 
 ⚡ Electronic engineer, working as **Application Engineer (AC Power)** at **Vertiv**.
+
 🎓 MSc in **Electronic Engineering** from the University of Bologna, with a thesis on **biocomputing**.
+
 🚀 I'm passionate about the integration between **electronics**, **AI**, **embedded systems**, and **Life Sciences**, with a strong interest in innovative and connected technologies.
 
 ## 🔧 Currently working on...
